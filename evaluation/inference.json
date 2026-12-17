@@ -1,0 +1,9 @@
+{
+  "browser": "Chrome 159.0.8154.59",
+  "device": "Apple M4 Pro",
+  "input": "Repeated public MediaPipe pose.jpg, 960x640 fake camera, 10s polling at 100ms after warmup",
+  "samples": 97,
+  "median_knee_deg": 175,
+  "median_ui_fps": 22,
+  "median_processing_ms": 15
+}

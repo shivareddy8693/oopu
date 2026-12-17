@@ -1,0 +1,98 @@
+[
+  {
+    "exercise": "squat",
+    "scenario": "five complete",
+    "expected": 5,
+    "actual": 5,
+    "invalid_ms": 0,
+    "warnings": 0
+  },
+  {
+    "exercise": "squat",
+    "scenario": "idle",
+    "expected": 0,
+    "actual": 0,
+    "invalid_ms": 0,
+    "warnings": 0
+  },
+  {
+    "exercise": "squat",
+    "scenario": "partial depth",
+    "expected": 0,
+    "actual": 0,
+    "invalid_ms": 0,
+    "warnings": 0
+  },
+  {
+    "exercise": "squat",
+    "scenario": "long occlusion",
+    "expected": 0,
+    "actual": 0,
+    "invalid_ms": 800,
+    "warnings": 1
+  },
+  {
+    "exercise": "squat",
+    "scenario": "two shallow then full",
+    "expected": 1,
+    "actual": 1,
+    "invalid_ms": 0,
+    "warnings": 0
+  },
+  {
+    "exercise": "squat",
+    "scenario": "short dropout",
+    "expected": 1,
+    "actual": 1,
+    "invalid_ms": 160,
+    "warnings": 1
+  },
+  {
+    "exercise": "bicep_curl",
+    "scenario": "five complete",
+    "expected": 5,
+    "actual": 5,
+    "invalid_ms": 0,
+    "warnings": 0
+  },
+  {
+    "exercise": "bicep_curl",
+    "scenario": "too fast",
+    "expected": 0,
+    "actual": 0,
+    "invalid_ms": 0,
+    "warnings": 0
+  },
+  {
+    "exercise": "bicep_curl",
+    "scenario": "tracking lost",
+    "expected": 0,
+    "actual": 0,
+    "invalid_ms": 800,
+    "warnings": 1
+  },
+  {
+    "exercise": "bicep_curl",
+    "scenario": "idle jitter",
+    "expected": 0,
+    "actual": 0,
+    "invalid_ms": 0,
+    "warnings": 0
+  },
+  {
+    "exercise": "bicep_curl",
+    "scenario": "timeout",
+    "expected": 0,
+    "actual": 0,
+    "invalid_ms": 0,
+    "warnings": 0
+  },
+  {
+    "exercise": "bicep_curl",
+    "scenario": "bounce",
+    "expected": 1,
+    "actual": 1,
+    "invalid_ms": 0,
+    "warnings": 0
+  }
+]
