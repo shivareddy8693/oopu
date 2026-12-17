@@ -378,7 +378,8 @@ function App() {
                   </b>
                 </div>
                 <div className="total">
-                  {String(c.events.length).padStart(2, "0")} <span>reps</span>
+                  {String(c.events.length).padStart(2, "0")}{" "}
+                  <span>{c.events.length === 1 ? "rep" : "reps"}</span>
                 </div>
                 <div className="between">
                   <h3>{squat ? "Knee" : "Elbow"} angle</h3>
@@ -436,7 +437,8 @@ function App() {
               {name[exercise]} · {side} {demo ? " · SIMULATED" : ""}
             </small>
             <div className="total">
-              {c.events.length} <span>reps</span>
+              {c.events.length}{" "}
+              <span>{c.events.length === 1 ? "rep" : "reps"}</span>
             </div>
             <h2>
               {timer(elapsed)} active · {c.losses} tracking interruptions
@@ -465,7 +467,8 @@ function App() {
                 </button>
                 <h2>
                   {name[selected.exercise]} · {selected.side} ·{" "}
-                  {selected.total_reps} reps
+                  {selected.total_reps}{" "}
+                  {selected.total_reps === 1 ? "rep" : "reps"}
                 </h2>
                 <p>
                   {timer(selected.duration_ms)} active ·{" "}
@@ -477,7 +480,10 @@ function App() {
               <>
                 <h2>
                   {history.length
-                    ? history.length + " saved sessions"
+                    ? history.length +
+                      (history.length === 1
+                        ? " saved session"
+                        : " saved sessions")
                     : "No sessions yet"}
                 </h2>
                 {history.map((s) => (
@@ -513,7 +519,7 @@ function App() {
                         }}
                       />
                     </div>
-                    {s.total_reps} reps
+                    {s.total_reps} {s.total_reps === 1 ? "rep" : "reps"}
                     <ChevronRight />
                   </button>
                 ))}
