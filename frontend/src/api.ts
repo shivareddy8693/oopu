@@ -16,8 +16,16 @@ export type Session = Omit<Log, "active_ms" | "reps"> & {
   reps?: Event[];
 };
 export const browserOnly = import.meta.env.VITE_STORAGE === "browser";
-const key = "posetally.v1";
-const read = (): Session[] => JSON.parse(localStorage.getItem(key) ?? "[]");
+const key = "oopu.v1";
+// Read the previous site's log until the first save under the new name.
+// Leave the prior log untouched so a rollback can still read it.
+const previousKey = import.meta.env.VITE_PREVIOUS_WORKOUT_STORAGE_KEY;
+function read(): Session[] {
+  const saved =
+    localStorage.getItem(key) ??
+    (previousKey ? localStorage.getItem(previousKey) : null);
+  return JSON.parse(saved ?? "[]");
+}
 async function api(path: string, options?: RequestInit) {
   const response = await fetch("/api/sessions" + path, options);
   if (!response.ok)

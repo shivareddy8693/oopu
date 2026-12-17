@@ -1,10 +1,14 @@
-# PoseTally AI
+# Oopu
 
-[Start a workout](https://shivareddy8693.github.io/posetally-ai/) · [Watch the simulated walkthrough](https://shivareddy8693.github.io/posetally-ai/demo.mp4) · [Read the session results](evaluation/results.json)
+**Real-Time Computer Vision Fitness Coach**
 
-Count squat and bicep curl repetitions from a side view. PoseTally estimates landmarks on the device, shows the measured joint angle and records a repetition only after a complete cycle. Users decide whether to save their session.
+Computer Vision · Pose Estimation · Real-Time AI
 
-![PoseTally exercise setup and knee position guide](docs/studio.png)
+[Start a workout](https://shivareddy8693.github.io/oopu/) · [Watch the simulated walkthrough](https://shivareddy8693.github.io/oopu/demo.mp4) · [Read the session results](evaluation/results.json)
+
+Count squat and bicep curl repetitions from a side view. Oopu estimates landmarks on the device, shows the measured joint angle and records a repetition only after a complete cycle. Users decide whether to save their session.
+
+![Oopu exercise setup and knee position guide](docs/studio.png)
 
 ## Try it
 
@@ -19,15 +23,15 @@ Count squat and bicep curl repetitions from a side view. PoseTally estimates lan
 Requires Python 3.12, Node 22 or newer, npm, a POSIX shell and a recent browser with WebAssembly and camera support. Tested in Chrome on macOS.
 
 ```bash
-git clone https://github.com/shivareddy8693/posetally-ai.git
-cd posetally-ai
+git clone https://github.com/shivareddy8693/oopu.git
+cd oopu
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ./run.sh
 ```
 
-Open [PoseTally](http://127.0.0.1:8001/) or the [FastAPI explorer](http://127.0.0.1:8001/docs). The script runs npm ci, copies WASM from the pinned MediaPipe package, checks the SHA-256 of the [Pose Landmarker Lite float16 v1 model](https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task), bundles React and serves it from FastAPI. The SQLite file defaults to `workouts.db`. Set DATABASE in .env to change its path.
+Open [Oopu](http://127.0.0.1:8001/) or the [FastAPI explorer](http://127.0.0.1:8001/docs). The script runs npm ci, copies WASM from the pinned MediaPipe package, checks the SHA-256 of the [Pose Landmarker Lite float16 v1 model](https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task), bundles React and serves it from FastAPI. The SQLite file defaults to `workouts.db`. Set DATABASE in .env to change its path.
 
 For development, run `python -m uvicorn backend.main:app --port 8001` and in another terminal `cd frontend && npm ci && node assets.mjs && npm run dev`. Open the Vite address at localhost port 5173. Camera access requires HTTPS or localhost.
 

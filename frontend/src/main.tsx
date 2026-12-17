@@ -248,7 +248,7 @@ function App() {
             <i>
               <Activity />
             </i>
-            PoseTally <small>AI</small>
+            Oopu
           </b>
           <nav>
             <button
@@ -534,7 +534,7 @@ function App() {
           {api.browserOnly
             ? "Session storage · this browser"
             : "Session storage · local SQLite"}{" "}
-          <a href="https://github.com/shivareddy8693/posetally-ai">
+          <a href="https://github.com/shivareddy8693/oopu">
             Source on GitHub ↗
           </a>
         </footer>

@@ -24,6 +24,8 @@ jobs:
       - run: python -m pytest -q
       - name: Test, evaluate and bundle
         working-directory: frontend
+        env:
+          VITE_PREVIOUS_WORKOUT_STORAGE_KEY: ${{ vars.PREVIOUS_WORKOUT_STORAGE_KEY }}
         run: |
           npm ci
           node assets.mjs

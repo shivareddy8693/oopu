@@ -15,7 +15,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 
 load_dotenv()
-app = FastAPI(title="PoseTally AI")
+app = FastAPI(title="Oopu", description="Real-Time Computer Vision Fitness Coach")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
